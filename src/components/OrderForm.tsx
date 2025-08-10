@@ -59,7 +59,7 @@ export default function OrderForm({ onSubmit }: OrderFormProps) {
     }
 
     if (isPaid && !paymentMethod) {
-      toast.error('Veuillez sélectionner un mode de paiement');
+      toast.error('Veuillez sélectionner un mode de paiement !');
       return;
     }
 
